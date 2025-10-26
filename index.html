@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Appointment Booking — Stage 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Doctor Appointment Booking — Stage 1</h1>
+      <p class="muted">Client-only prototype. Appointments are saved to your browser (localStorage).</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <!-- Doctors Section -->
+      <section class="card">
+        <h2>Available Doctors</h2>
+        <div id="doctorList"></div>
+      </section>
+
+      <!-- Booking Form + Appointments -->
+      <aside class="card sidebar">
+        <h2>Book an Appointment</h2>
+        <form id="bookingForm">
+          <label for="doctorSelect">Doctor</label>
+          <select id="doctorSelect" required></select>
+
+          <label for="patientName">Patient name</label>
+          <input id="patientName" type="text" placeholder="Your full name" required />
+
+          <label for="date">Date</label>
+          <input id="date" type="date" required />
+
+          <label for="time">Time</label>
+          <input id="time" type="time" required />
+
+          <label for="reason">Reason (optional)</label>
+          <textarea id="reason" placeholder="Short description"></textarea>
+
+          <button type="submit" id="submitBtn" class="book-btn">Confirm Booking</button>
+        </form>
+
+        <section class="appointments-list">
+          <h3>Your Appointments</h3>
+          <div id="appointments"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">Confirm Appointment</h3>
+        <button id="closeModal">✕</button>
+      </div>
+      <div id="modalBody"></div>
+      <div class="modal-footer">
+        <button id="confirmBook" class="book-btn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Prototype — No backend. Open-source and extensible.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

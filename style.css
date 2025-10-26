@@ -1,0 +1,113 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  margin: 0;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+header {
+  background: linear-gradient(90deg, #111827, #1f2937);
+  color: white;
+  padding: 20px;
+}
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+h1 { margin: 0; font-size: 20px; }
+.grid { display: grid; grid-template-columns: 1fr 350px; gap: 20px; }
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+.doctor {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eef2f7;
+}
+.doctor:last-child { border-bottom: none; }
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #e6eefc, #cfe0ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #0f172a;
+}
+.meta { flex: 1; }
+.name { font-weight: 700; font-size: 16px; }
+.spec { color: #475569; font-size: 14px; }
+.book-btn {
+  background: #0ea5a4;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+label { display: block; font-size: 13px; margin-bottom: 6px; color: #374151; }
+input, select, textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e6eef7;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+textarea { min-height: 80px; resize: vertical; }
+.muted { color: #6b7280; font-size: 13px; }
+.appointments-list { margin-top: 16px; }
+.appt {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #eef2f7;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  margin-bottom: 8px;
+}
+.danger {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal {
+  width: 100%;
+  max-width: 560px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.4);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer {
+  text-align: center;
+  color: #6b7280;
+  padding: 16px 0 40px;
+}
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+  .sidebar { order: -1; }
+}
